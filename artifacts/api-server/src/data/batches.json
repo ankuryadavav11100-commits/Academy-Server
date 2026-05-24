@@ -1,0 +1,50 @@
+[
+  {
+    "id": "class-9",
+    "name": "Class 9",
+    "description": "Foundation science and mathematics for Class 9 students",
+    "thumbnail": "https://placehold.co/400x250/1a1a2e/e94560?text=Class+9",
+    "totalSubjects": 5,
+    "totalStudents": 12400
+  },
+  {
+    "id": "class-10",
+    "name": "Class 10",
+    "description": "Board exam preparation with complete NCERT coverage for Class 10",
+    "thumbnail": "https://placehold.co/400x250/16213e/0f3460?text=Class+10",
+    "totalSubjects": 5,
+    "totalStudents": 18900
+  },
+  {
+    "id": "class-11",
+    "name": "Class 11",
+    "description": "In-depth science stream for Class 11 with JEE/NEET foundation",
+    "thumbnail": "https://placehold.co/400x250/0f3460/e94560?text=Class+11",
+    "totalSubjects": 5,
+    "totalStudents": 22100
+  },
+  {
+    "id": "class-12",
+    "name": "Class 12",
+    "description": "Board exam and entrance exam preparation for Class 12 students",
+    "thumbnail": "https://placehold.co/400x250/533483/e94560?text=Class+12",
+    "totalSubjects": 5,
+    "totalStudents": 27300
+  },
+  {
+    "id": "jee",
+    "name": "JEE",
+    "description": "Comprehensive Joint Entrance Examination preparation — Mains & Advanced",
+    "thumbnail": "https://placehold.co/400x250/e94560/1a1a2e?text=JEE",
+    "totalSubjects": 3,
+    "totalStudents": 34600
+  },
+  {
+    "id": "neet",
+    "name": "NEET",
+    "description": "Complete National Eligibility cum Entrance Test preparation for medical aspirants",
+    "thumbnail": "https://placehold.co/400x250/0f3460/ffffff?text=NEET",
+    "totalSubjects": 3,
+    "totalStudents": 29800
+  }
+]
